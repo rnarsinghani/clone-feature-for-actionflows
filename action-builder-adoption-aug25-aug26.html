@@ -133,33 +133,33 @@
     <h1>Action Builder — Adoption Analysis
       <span class="ga-pill">🚀 GA: October 2025</span>
     </h1>
-    <p>Global (AMER + EMEA) · v2 Definition · Penetrated = ≥1 execution/6 months · Adopted = ≥400 non-test actions in last 28 days · Aug 2025 – Aug 2026</p>
+    <p>Global (AMER + EMEA) · v3 Definition (dbt flags, same as adoption dashboard) · Penetrated = ≥1 execution/6 months · Adopted = ≥400 actions/28d + ≥3 of 4 weeks active · Aug 2025 – Dec 2026 · refreshed Dec 3, 2026</p>
   </div>
 
   <div class="stat-row">
     <div class="stat-tile">
       <div class="label">Penetrated</div>
-      <div class="value">2,010</div>
-      <div class="sub">of 72,274 eligible CRMs · ARR $483.9M</div>
-      <div class="delta">↑ +1,790 since GA (October 2025)</div>
+      <div class="value">3,712</div>
+      <div class="sub">of 69,620 eligible CRMs · ARR $748.4M</div>
+      <div class="delta">↑ +1,702 since Aug 30 · v3, Dec 1 snapshot</div>
     </div>
     <div class="stat-tile">
       <div class="label">Activated</div>
-      <div class="value">1,296</div>
-      <div class="sub">active in ≥2 of 4 weeks · ARR $370.9M</div>
-      <div class="delta">64.6% of penetrated</div>
+      <div class="value">2,557</div>
+      <div class="sub">active in ≥2 of 4 weeks · ARR $619.8M</div>
+      <div class="delta">68.9% of penetrated</div>
     </div>
     <div class="stat-tile">
       <div class="label">Adopted (≥400/28d)</div>
-      <div class="value">872</div>
-      <div class="sub">≥400 non-test actions in 28 days · ARR $277.5M</div>
-      <div class="delta">↑ 67.3% of activated accounts</div>
+      <div class="value">1,704</div>
+      <div class="sub">≥400 actions in 28 days + ≥3 of 4 weeks · ARR $509.2M</div>
+      <div class="delta">66.6% of activated · v3 definition</div>
     </div>
     <div class="stat-tile">
       <div class="label">Penetration Rate</div>
-      <div class="value" style="color:var(--series-1)">2.78%</div>
-      <div class="sub">Aug 30, 2026</div>
-      <div class="delta">↑ +2.64pp since GA</div>
+      <div class="value" style="color:var(--series-1)">5.33%</div>
+      <div class="sub">Dec 1, 2026</div>
+      <div class="delta">↑ +5.19pp since GA · ↑ +2.55pp since Aug 30</div>
     </div>
   </div>
 
@@ -419,7 +419,7 @@
   <div class="chart-grid-1">
     <div class="chart-card">
       <h2>What's Driving Executions — Invocation Source Breakdown (Last 6 Months · AMER)</h2>
-      <p>Domain events (ticket.created, tags changed, etc.) drive 96.5% of all executions. Copilot and AI Agent sources are small but growing.</p>
+      <p>Domain events (ticket.created, tags changed, etc.) drive 90.7% of all executions (581M of 641M, AMER last 6 months). Inbound webhooks 4.1%. AI-invoked actions (Copilot + Task Agents + AI Agents + Custom Agents) ≈ 0.8% and growing — refreshed Dec 3, 2026.</p>
       <div class="chart-wrap" style="height:200px"><canvas id="chartInvocSource"></canvas></div>
       <div class="legend" style="margin-top:12px">
         <div class="legend-item"><div class="legend-dot" style="background:var(--series-1)"></div> Domain Events (tickets/users/objects)</div>
@@ -439,21 +439,21 @@
   <div class="stat-row-3">
     <div class="stat-tile">
       <div class="label">#1 Trigger (ticket.created)</div>
-      <div class="value">1,237</div>
-      <div class="sub">accounts · 85,640 flows configured</div>
+      <div class="value">3,111</div>
+      <div class="sub">accounts · 164,830 flows configured</div>
       <div class="delta">Most-used trigger by wide margin</div>
     </div>
     <div class="stat-tile">
       <div class="label">Run on Demand (Copilot/AI)</div>
-      <div class="value">640</div>
-      <div class="sub">accounts · 1,304 invocable flows</div>
-      <div class="delta">#2 trigger · AI-invoked flows</div>
+      <div class="value">2,015</div>
+      <div class="sub">accounts · 5,995 invocable flows</div>
+      <div class="delta">#2 trigger · AI-invoked flows · 3× since Sep</div>
     </div>
     <div class="stat-tile">
       <div class="label">Scheduled Triggers</div>
-      <div class="value">247</div>
-      <div class="sub">accounts · 410 scheduled flows</div>
-      <div class="delta">Daily/hourly batch automation</div>
+      <div class="value">647</div>
+      <div class="sub">accounts · 1,387 scheduled flows</div>
+      <div class="delta">Daily/hourly batch automation · Dec 3 refresh</div>
     </div>
   </div>
 
@@ -473,7 +473,7 @@
   <!-- ═══════════════════════════════════════════════════ -->
   <!-- SECTION I: EAP SIGNUPS                              -->
   <!-- ═══════════════════════════════════════════════════ -->
-  <div class="section-label">I · Action Flows EAP — Signup Momentum (signups refreshed Oct 5, 2026 · paying split as of Sep 22 · excl. internal accounts)</div>
+  <div class="section-label">I · Action Flows EAP — Signup Momentum (refreshed Dec 3, 2026 · paying = CORE_BASE_PLAN not null · excl. internal accounts)</div>
 
   <div class="stat-row">
     <div class="stat-tile">
@@ -485,19 +485,19 @@
     <div class="stat-tile">
       <div class="label">Paying Customers</div>
       <div class="value" style="color:var(--series-1)">720</div>
-      <div class="sub">63.9% of external opt-ins are paying · Sep 22 snapshot — not refreshed Oct 5</div>
+      <div class="sub">57.1% of external opt-ins are paying · Dec 2 snapshot</div>
       <div class="delta">↑ +63 since Sep 17 · AMER 437 · EMEA 283</div>
     </div>
     <div class="stat-tile">
       <div class="label">AMER Paying</div>
       <div class="value" style="color:var(--series-2)">437</div>
-      <div class="sub">of 681 AMER opt-ins (64.2%) · Sep 22 snapshot — not refreshed Oct 5</div>
+      <div class="sub">of 1,224 AMER external opt-ins (57.8%) · Dec 2 snapshot</div>
       <div class="delta">↑ +49 since Sep 17 · +63 new paying since Sep 17 (AMER+EMEA)</div>
     </div>
     <div class="stat-tile">
       <div class="label">EMEA Paying</div>
       <div class="value" style="color:var(--series-3)">283</div>
-      <div class="sub">of 446 EMEA opt-ins (63.5%) · Sep 22 snapshot — not refreshed Oct 5</div>
+      <div class="sub">of 944 EMEA external opt-ins (56.0%) · Dec 2 snapshot</div>
       <div class="delta">↑ +39 since Sep 17 · EMEA paying rate 63% vs AMER 64%</div>
     </div>
   </div>
@@ -611,44 +611,44 @@
   <!-- ═══════════════════════════════════════════════════ -->
   <!-- SECTION I-B: ADMIN COPILOT FLOW GENERATION           -->
   <!-- ═══════════════════════════════════════════════════ -->
-  <div class="section-label" style="margin-top:28px">I · Admin Copilot → Flow Generation — Real Customer Value (since Aug 20, 2026 EAP start · refreshed Sep 4)</div>
+  <div class="section-label" style="margin-top:28px">I · Admin Copilot → Flow Generation — Real Customer Value (since Aug 20, 2026 EAP start · refreshed Dec 3, 2026)</div>
 
   <div class="stat-row">
     <div class="stat-tile">
       <div class="label">Accounts Using Copilot</div>
-      <div class="value" style="color:var(--series-1)">283</div>
-      <div class="sub">AMER 186 · EMEA 97 · since EAP start Aug 20</div>
-      <div class="delta">↑ +39 since Sep 7 · excl. internal (canonical, since Aug 20)</div>
+      <div class="value" style="color:var(--series-1)">1,938</div>
+      <div class="sub">AMER 1,066 · EMEA 872 · since EAP start Aug 20</div>
+      <div class="delta">↑ 6.8× since Sep 7 · excl. internal (canonical, since Aug 20)</div>
     </div>
     <div class="stat-tile">
       <div class="label">Flows Generated by Copilot</div>
-      <div class="value">758</div>
-      <div class="sub">758 Copilot-generated (583 created + 175 modified)</div>
-      <div class="delta">AMER 482 · EMEA 276 · 77% created (net-new) · 23% improved existing</div>
+      <div class="value">6,149</div>
+      <div class="sub">6,149 Copilot-generated (6,144 created + 5 modified)</div>
+      <div class="delta">AMER 3,431 · EMEA 2,718 · 99.9% created (net-new)</div>
     </div>
     <div class="stat-tile">
       <div class="label">Activation Rate</div>
-      <div class="value" style="color:var(--series-3)">57.1%</div>
-      <div class="sub">433 of 758 Copilot-created flows activated</div>
-      <div class="delta">433 activated of 758 generated</div>
+      <div class="value" style="color:var(--series-3)">55.2%</div>
+      <div class="sub">3,392 of 6,149 Copilot-generated flows activated</div>
+      <div class="delta">AMER 1,878 · EMEA 1,514 activated</div>
     </div>
     <div class="stat-tile">
       <div class="label">Production Executions</div>
-      <div class="value" style="color:var(--series-2)">1.92M</div>
-      <div class="sub">480 Copilot flows ran in production · 63% of generated</div>
-      <div class="delta">AMER 1.63M (5,591/flow) vs EMEA 297K (1,574/flow) · deduped DONE execs</div>
+      <div class="value" style="color:var(--series-2)">61.5M</div>
+      <div class="sub">3,392 Copilot flows ran in production · 55% of generated</div>
+      <div class="delta">AMER 22.0M (10,006/flow) vs EMEA 39.5M (26,078/flow) · deduped DONE execs</div>
     </div>
   </div>
 
   <div class="chart-grid-2">
     <div class="chart-card">
       <h2>Admin Copilot Flow Funnel — Since EAP Start (Aug 20)</h2>
-      <p>63% of Copilot-generated flows ran in production (DONE execs). 77% are net-new creations (saveWorkflow); 23% improved existing flows (updateWorkflowMetadata). Customers are using Copilot to build automations they wouldn't have built manually.</p>
+      <p>55% of Copilot-generated flows ran in production (DONE execs). 99.9% are net-new creations (saveWorkflow). Copilot now generates ~36% of all new flows (Nov). Customers are using Copilot to build automations they wouldn't have built manually — refreshed Dec 3, 2026.</p>
       <div class="chart-wrap" style="height:220px"><canvas id="chartEapFunnel"></canvas></div>
     </div>
     <div class="chart-card">
       <h2>AMER vs EMEA — Copilot Flows Created, Activated, Executed</h2>
-      <p>AMER runs more executions per flow (5,591 vs 1,574 avg) — AMER has more accounts and more flows; EMEA Copilot flows are fewer but still high-volume production automations.</p>
+      <p>EMEA Copilot flows now average 26,078 executions/flow vs AMER 10,006 — EMEA Copilot flows are fewer but run at higher volume. AMER has more accounts and flows overall (Dec 3, 2026).</p>
       <div class="chart-wrap" style="height:220px"><canvas id="chartCopilotQuality"></canvas></div>
       <div class="legend" style="margin-top:10px">
         <div class="legend-item"><div class="legend-dot" style="background:var(--series-1)"></div>Flows created</div>
@@ -659,7 +659,7 @@
   </div>
 
   <div class="chart-card" style="margin-bottom:16px">
-    <h2>Top Accounts by Admin Copilot Flow Executions (last 30 days · as of Sep 22 — not refreshed Oct 5)</h2>
+    <h2>Top Accounts by Admin Copilot Flow Executions (last 30 days · as of Sep 22 — not yet refreshed Dec 3)</h2>
     <p>10 accounts account for the majority of all Copilot flow executions. RNBW Holdings (safecorp, AMER) leads by volume with ~1.78M executions in the last 30 days, followed by Hellotickets (hellotickets, EMEA) at ~1.01M and Globalization Partners (globalization-partners, AMER) — all on Copilot-generated flows running autonomously at scale.</p>
     <div class="chart-wrap" style="height:260px"><canvas id="chartCopilotTopAccounts"></canvas></div>
   </div>
@@ -670,7 +670,7 @@
   <!-- ═════════════════════════════════════════════════════ -->
   <!-- SECTION I-B2: ADMIN COPILOT FLOW GENERATION + WEEKLY RUNS (Sep 17) -->
   <!-- ═══════════════════════════════════════════════════ -->
-  <div class="section-label" style="margin-top:28px">I · Admin Copilot → Flow Generation & Weekly Production Runs (since Aug 20 EAP start · refreshed Oct 5, 2026 · external accounts only — flags + subdomain exclusion)</div>
+  <div class="section-label" style="margin-top:28px">I · Admin Copilot → Flow Generation & Weekly Production Runs (since Aug 20 EAP start · refreshed Dec 3, 2026 for funnel tiles above; weekly-runs chart retained from Oct 5)</div>
 
   <div class="stat-row">
     <div class="stat-tile">
@@ -751,14 +751,14 @@
   </div>
 
   <div class="chart-card" style="margin-bottom:16px">
-    <h2>Manual vs Copilot — Flows Created & Activated (last 365 days, excl. internal)</h2>
-    <p>Over a full year, ~28.9K flows were built manually vs 758 via Admin Copilot (Copilot started Aug 20, so its 365-day count equals its ~21-day count). Manual activation rate is 28.7% — most manually-built flows never go live. Copilot-generated flows activate at 57.1%, above the manual rate, so Copilot isn't a leakier funnel; it converts better. The gap is volume, not conversion. (Manual counts retained from Sep 4; Copilot counts refreshed Sep 10 via the canonical Aug 20-start query.)</p>
+    <h2>Manual vs Copilot — Flows Created & Activated (excl. internal)</h2>
+    <p>Copilot flows created since EAP start (Aug 20–Dec 2): 6,144, activating at 55.2%. Manual flows created May–Nov 2026: 27,902 — Copilot is now 35.7% of monthly new-flow creation (Nov) and still climbing. Copilot-generated flows activate at roughly twice the manual rate, so Copilot isn't a leakier funnel; it converts better. The gap is volume, not conversion. (Manual activation count retained from the Sep 4 refresh; manual creation window here is May–Nov 2026.)</p>
     <table class="eap-table">
-      <thead><tr><th>Method</th><th>Created (365d)</th><th>Activated</th><th>Activation rate</th></tr></thead>
+      <thead><tr><th>Method</th><th>Created</th><th>Activated</th><th>Activation rate</th></tr></thead>
       <tbody>
-        <tr><td>Manual (Action Builder UI)</td><td>28,916</td><td>8,305</td><td>28.7%</td></tr>
-        <tr><td>Admin Copilot</td><td>758</td><td>433</td><td>57.1%</td></tr>
-        <tr class="eap-new"><td><strong>Total</strong></td><td><strong>29,674</strong></td><td><strong>8,738</strong></td><td><strong>29.4%</strong></td></tr>
+        <tr><td>Manual (Action Builder UI)</td><td>27,902 (May–Nov 2026)</td><td>8,305 (as of Sep 4)</td><td>28.7%</td></tr>
+        <tr><td>Admin Copilot</td><td>6,144 (since Aug 20)</td><td>3,392</td><td>55.2%</td></tr>
+        <tr class="eap-new"><td><strong>Total</strong></td><td><strong>34,046</strong></td><td><strong>—</strong></td><td><strong>—</strong></td></tr>
       </tbody>
     </table>
   </div>
@@ -791,7 +791,7 @@
 
   <!-- Use case breakdown + customer detail table -->
   <!-- Net-new customer penetration via EAP -->
-  <div class="section-label" style="margin-top:28px">I · Admin Copilot EAP — Net-New Customer Penetration (all EAP signups, AMER + EMEA · as of Sep 10, 2026)</div>
+  <div class="section-label" style="margin-top:28px">I · Admin Copilot EAP — Net-New Customer Penetration (all EAP signups, AMER + EMEA · as of Sep 10, 2026 — not yet refreshed Dec 3)</div>
 
   <div class="stat-row">
     <div class="stat-tile">
@@ -998,7 +998,7 @@
   <div class="chart-grid-2">
     <div class="chart-card">
       <h2>Q7 — Cumulative Copilot Penetration &amp; Adoption (Week-over-Week)</h2>
-      <p>Near-zero through July, then a steep hockey stick from Aug 17 (EAP wave). 178 accounts using Copilot, 104 with active flows in production. Adoption rate: 58%.</p>
+      <p>Near-zero through July, then a steep hockey stick from Aug 17 (EAP wave). 1,938 accounts have generated a flow with Copilot; 1,319 have run one in production (68% adoption). Refreshed Dec 3, 2026.</p>
       <div class="chart-wrap" style="height:260px"><canvas id="chartCopilotWoW"></canvas></div>
       <div class="legend">
         <div class="legend-item"><div class="legend-line" style="background:var(--series-1)"></div>Cumulative penetrated (created ≥1 flow)</div>
@@ -1030,13 +1030,14 @@
   </div>
 
   <div class="report-footer">
-    Updated Sep 17, 2026 · v2 definition (ratified 2026-06-30) ·
-    EAP signups: Sep 17 (AMER + EMEA both fresh) · Segment/trend data: Aug 23 snapshot ·
-    1P/2P/3P execution mix: last 90 days, AMER + EMEA combined, non-test invocations only ·
-    Manual vs Copilot flow creation/activation (I-C): last 365 days, excl. internal, AMER + EMEA combined ·
-    Admin Copilot flow generation (I-B2) + EAP signup tiles + Net-new penetration (I): refreshed Sep 17 via Snowflake (Alice Zhang canonical Aug 20-start query, amended for service-data hook) — external customers excl. internal (z3n/z4n); prod execs = deduped DONE (successful) executions. I-B2: 361 accounts, 1,051 flows generated (780 created + 271 modified), 58.0% activation, 3.23M prod execs. EAP signups: 1,389 total, 967 external, 422 internal, 637 paying (AMER 392 · EMEA 245). Net-new (excl internal/sandbox/trial): 698 signed up, 256 built a Copilot flow, 351 activated. I-B (original) retained Sep 10 — 283 accounts, 758 flows (583 created + 175 modified), 57.1% activation, 1.92M prod execs. I-C manual counts retained from Sep 4; I-D use-case categorization retained from Sep 2 ·
-    Funnel tiles (Section A): refreshed Aug 30 — Penetrated 2,010 ($483.9M), Activated 1,296 ($370.9M), Adopted 872 ($277.5M, ≥400/28d), Penetration 2.78% · Section G execution-volume: refreshed Aug 30 — excl. internal & test accounts (Jul 91.4M, Aug partial 100.4M, active 1,660, since GA ~549M) ·
-    Adopted headline (Section A): ≥400 non-test actions in last 28 days (dashboard variant; v2 canonical + OKR target + trajectory recomputation flagged as follow-up)
+    Updated Dec 3, 2026 · v3 definition (dbt flags, same as the adoption dashboard; adopted = ≥400 actions/28d + ≥3 of 4 weeks) ·
+    Funnel tiles (Section A): Dec 1 snapshot, CRM grain, GLOBAL — Penetrated 3,712 ($748.4M) · Activated 2,557 ($619.8M) · Adopted 1,704 ($509.2M) · Penetration 5.33%. Segments/industry/trend charts (B–F) retained from the Aug 23 snapshot refresh ·
+    Section G: execution volume extended through Nov 2026 (Sep 159.0M · Oct 208.0M · Nov 262.1M, excl. internal & sandbox); flow-runs chart new Dec 3; invocation source refreshed (AMER, last 6 months) ·
+    Section H trigger tiles: Dec 3 (flows configured, both endpoints summed, last 3 months) ·
+    EAP signups (I): Dec 2 — 2,946 total, 778 internal, 2,168 external, 1,237 paying (AMER 708 · EMEA 529) ·
+    Copilot flow generation (I-B): Dec 3 — 1,938 accounts, 6,149 flows generated (6,144 created + 5 modified), 3,392 activated (55.2%), 61.5M production executions (deduped DONE, non-test) ·
+    Manual vs Copilot (I-C): Copilot since Aug 20; manual creation May–Nov 2026; manual activation retained Sep 4 ·
+    Not refreshed: top-accounts table (Sep 22), daily signup volume (Oct 5), net-new penetration (Sep 10), 1P/2P/3P execution mix (Sep), Q5/Q6/Q8 quality metrics (Sep)
   </div>
 
 </div>
@@ -1319,9 +1320,9 @@ new Chart(document.getElementById('chartTechSteps'), {
 });
 
 // ── G1: Monthly execution volume (log scale) ──
-const execMonths = ['Aug\'25','Sep\'25','Oct\'25','Nov\'25','Dec\'25','Jan\'26','Feb\'26','Mar\'26','Apr\'26','May\'26','Jun\'26','Jul\'26','Aug\'26*'];
-const execTotal  = [2916,18110,11178,5102,3098,1438,6128,28718,39077,269217045,87935525,91426792,100419092];
-const execAccts  = [17,25,40,39,40,35,58,71,65,908,1211,1377,1660];
+const execMonths = ['Aug\'25','Sep\'25','Oct\'25','Nov\'25','Dec\'25','Jan\'26','Feb\'26','Mar\'26','Apr\'26','May\'26','Jun\'26','Jul\'26','Aug\'26*','Sep\'26','Oct\'26','Nov\'26'];
+const execTotal  = [2916,18110,11178,5102,3098,1438,6128,28718,39077,269217045,87935525,91426792,100419092,158985214,208008487,262132965];
+const execAccts  = [17,25,40,39,40,35,58,71,65,908,1211,1377,1660,1708,2053,2356];
 
 new Chart(document.getElementById('chartExecVolume'), {
   type:'bar', plugins:[gaLinePlugin],
@@ -1435,10 +1436,10 @@ new Chart(document.getElementById('chartCopilotMoM'), {
 });
 
 // ── G3: Invocation source ──
-const sources = ['Domain Events\n(Tickets/Users/Objects)','Custom Agents\n(Task Registry)','Advanced AI Agents','Agent Copilot','Test Runs','SaaS Management','AI Agents API','Scheduled','Other'];
-const sourceCounts = [85048839,1966621,171870,69581,124302,71204,47119,10616,1103];
-const sourceColors = [BLUE+'cc',ORANGE+'cc',AQUA+'cc',YELLOW+'cc',GRAY,GRAY,GRAY,MAGENTA+'cc',GRAY];
-const sourceBorder = [BLUE,ORANGE,AQUA,YELLOW,GRAY_B,GRAY_B,GRAY_B,MAGENTA,GRAY_B];
+const sources = ['Domain Events\n(Tickets/Users/Objects)','Inbound Webhooks','Unknown','Scheduled','Task Agents','Agent Copilot\n(Action Catalog)','AI Agents Advanced','Custom Agents','Test Runs & Other'];
+const sourceCounts = [581006989,26293566,20655783,7858771,2262248,453147,335413,168853,796479];
+const sourceColors = [BLUE+'cc',ORANGE+'cc',GRAY,AQUA+'cc',YELLOW+'cc',MAGENTA+'cc',VIOLET+'cc',VIOLET+'cc',GRAY];
+const sourceBorder = [BLUE,ORANGE,GRAY_B,AQUA,YELLOW,MAGENTA,VIOLET,VIOLET,GRAY_B];
 
 new Chart(document.getElementById('chartInvocSource'), {
   type:'bar',
@@ -1649,9 +1650,9 @@ new Chart(document.getElementById('chartEapDaily'), {
 });
 
 // ── K1: Q7 WoW trend ──
-const wowWeeks = ['Jun 1','Jun 8','Jun 15','Jun 29','Jul 6','Jul 13','Jul 20','Jul 27','Aug 3','Aug 10','Aug 17','Aug 24'];
-const wowPen   = [1, 2, 2, 4, 9, 11, 13, 16, 18, 29, 96, 178];
-const wowAdopt = [1, 1, 2, 4, 5,  7,  8, 11, 13, 20, 50, 104];
+const wowWeeks = ["Aug 3", "Aug 10", "Aug 17", "Aug 24", "Aug 31", "Sep 7", "Sep 14", "Sep 21", "Sep 28", "Oct 5", "Oct 12", "Oct 19", "Oct 26", "Nov 2", "Nov 9", "Nov 16", "Nov 23", "Nov 30"];
+const wowPen   = [0, 0, 37, 124, 211, 278, 372, 445, 524, 616, 694, 776, 897, 1135, 1381, 1667, 1846, 1938];
+const wowAdopt = [1, 40, 51, 107, 142, 189, 250, 298, 356, 420, 480, 535, 610, 756, 915, 1115, 1259, 1319];
 new Chart(document.getElementById('chartCopilotWoW'), {
   type:'line',
   data:{ labels: wowWeeks, datasets:[
